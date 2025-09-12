@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Lavanya GC</h1>
+ <h1 align="center">Hi 👋, I'm Lavanya GC</h1>
 <h3 align="center">💻 Web Developer | Passionate about Frontend, Backend & Building Beautiful UIs</h3>
 
 <p align="center">
@@ -6,7 +6,7 @@
 </p>
 
 ## 📊 GitHub Stats
-
+                                                                                                                                                                                                       
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=lavanya-gc&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180"/>
   <img src="https://streak-stats.demolab.com/?user=lavanya-gc&theme=tokyonight" alt="Streak Stats" height="180"/>
